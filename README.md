@@ -2,6 +2,11 @@
 
 Application mobile Android (Flutter) hors-ligne pour l'église **Amour Divin Tabernacle** — *Église du Message du Temps de la Fin (William Marrion Branham)*.
 
+## 📥 Télécharger l'APK Android (`v1.0.0`)
+
+- **Android récent (recommandé — 64 bits, 19,4 Mo)** : [amour-divin-tabernacle-v1.0.0-arm64-v8a.apk](https://github.com/obedaiglonmalanda/Eglise/raw/apk-releases/amour-divin-tabernacle-v1.0.0-arm64-v8a.apk)
+- **Android plus ancien (32 bits, 17,0 Mo)** : [amour-divin-tabernacle-v1.0.0-armeabi-v7a.apk](https://github.com/obedaiglonmalanda/Eglise/raw/apk-releases/amour-divin-tabernacle-v1.0.0-armeabi-v7a.apk)
+
 ## Fonctionnalités intégrées
 
 - **Accueil** : méditation du jour (W. M. Branham), verset du jour avec **lecture audio TTS**, raccourcis rapides, prédication mise en avant, aperçu du programme des cultes et annonces récentes.
