@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q1",
+    "dayIndex": 1,
+    "quote": "La foi véritable repose entièrement sur la Parole révélée de Dieu : lorsque Dieu a parlé, le croyant croit et s'en tient à ce qui est écrit.",
+    "author": "William Marrion Branham",
+    "reference": "Note de méditation — à remplacer par un extrait officiel (VGR)",
+    "isPlaceholder": true,
+    "verseRef": "Hébreux 13:8",
+    "verseText": "Jésus-Christ est le même hier, aujourd'hui, et éternellement."
+  },
+  {
+    "id": "q2",
+    "dayIndex": 2,
+    "quote": "Le temps du soir a été promis pour ramener la foi des enfants à la foi des pères apostoliques, par la manifestation pure de la Parole.",
+    "author": "William Marrion Branham",
+    "reference": "Note de méditation — thème Malachie 4:5-6 (à compléter avec texte officiel)",
+    "isPlaceholder": true,
+    "verseRef": "Malachie 4:5-6",
+    "verseText": "Voici, je vous enverrai Élie, le prophète, avant que le jour de l'Éternel arrive, ce jour grand et redoutable. Il ramènera le cœur des pères à leurs enfants, et le cœur des enfants à leurs pères."
+  },
+  {
+    "id": "q3",
+    "dayIndex": 3,
+    "quote": "Dieu se révèle dans la simplicité et dans l'humilité. Ne cherchons pas la grandeur humaine, mais une marche sincère devant Lui chaque jour.",
+    "author": "William Marrion Branham",
+    "reference": "Note de méditation — à remplacer par un extrait officiel (VGR)",
+    "isPlaceholder": true,
+    "verseRef": "Jean 14:6",
+    "verseText": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi."
+  },
+  {
+    "id": "q4",
+    "dayIndex": 4,
+    "quote": "La prière sincère d'un cœur humble ouvre les portes que l'homme ne peut ouvrir. Demeurons persévérants dans la communion avec le Seigneur.",
+    "author": "William Marrion Branham",
+    "reference": "Note de méditation — à remplacer par un extrait officiel (VGR)",
+    "isPlaceholder": true,
+    "verseRef": "Psaume 23:1-2",
+    "verseText": "L'Éternel est mon berger: je ne manquerai de rien. Il me fait reposer dans de verts pâturages, il me dirige près des eaux paisibles."
+  },
+  {
+    "id": "q5",
+    "dayIndex": 5,
+    "quote": "Le Signe de l'alliance est la Vie même de Christ manifestée en nous par le Saint-Esprit, produisant l'amour divin envers Dieu et envers nos frères.",
+    "author": "William Marrion Branham",
+    "reference": "Note de méditation — à remplacer par un extrait officiel (VGR)",
+    "isPlaceholder": true,
+    "verseRef": "Jean 3:16",
+    "verseText": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle."
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "h1",
+    "number": 1,
+    "title": "À Toi la gloire",
+    "author": "Edmond Budry (1884) — Domaine public",
+    "category": "Louange",
+    "refrain": "À Toi la gloire,\nÔ Ressuscité!\nÀ Toi la victoire\nPour l'éternité!",
+    "verses": [
+      "Brillant de lumière,\nL'ange est descendu,\nIl roule la pierre\nDu tombeau vaincu.",
+      "Vois-le paraître:\nC'est Lui, c'est Jésus,\nTon Sauveur, ton Maître;\nOh! ne doute plus!",
+      "Craindrais-je encore?\nIl vit à jamais,\nCelui que j'adore,\nLe Prince de paix."
+    ]
+  },
+  {
+    "id": "h2",
+    "number": 2,
+    "title": "Quel ami fidèle et tendre",
+    "author": "Joseph Scriven / trad. É. Budry — Domaine public",
+    "category": "Prière & Confiance",
+    "refrain": "",
+    "verses": [
+      "Quel ami fidèle et tendre\nNous avons en Jésus-Christ,\nToujours prêt à nous entendre,\nÀ répondre à notre cri!\nIl connaît nos défaillances,\nNos chutes de chaque jour.\nSévère en ses exigences,\nIl est riche en son amour.",
+      "Quel ami fidèle et tendre\nNous avons en Jésus-Christ,\nToujours prêt à nous défendre\nQuand nous presse l'ennemi!\nIl nous suit dans la mêlée,\nNous entoure de ses bras,\nEt c'est lui qui tient l'épée\nQui décide des combats.",
+      "Quel ami fidèle et tendre\nNous avons en Jésus-Christ,\nToujours prêt à nous apprendre\nÀ vaincre en comptant sur lui!\nS'il nous voit vrais et sincères\nÀ chercher la sainteté,\nIl écoute nos prières\nEt nous met en liberté."
+    ]
+  },
+  {
+    "id": "h3",
+    "number": 3,
+    "title": "Grand Dieu, nous te bénissons",
+    "author": "Tradition francophone — Domaine public",
+    "category": "Adoration",
+    "refrain": "",
+    "verses": [
+      "Grand Dieu, nous te bénissons,\nNous célébrons tes louanges;\nÉternel, nous t'exaltons\nDe concert avec les anges;\nEt prosternés devant toi,\nNous t'adorons, ô grand Roi!",
+      "Saint, saint, saint est l'Éternel,\nLe Seigneur, Dieu des armées!\nSon pouvoir est immortel;\nSes œuvres partout semées\nFont éclater sa grandeur,\nSa majesté, sa splendeur.",
+      "Sauve ton peuple, Seigneur,\nEt bénis ton héritage;\nQue ta gloire et ta splendeur\nSoient à jamais son partage;\nConduis-le par ton amour\nJusqu'au céleste séjour."
+    ]
+  },
+  {
+    "id": "h4",
+    "number": 4,
+    "title": "Tel que je suis",
+    "author": "Charlotte Elliott — Domaine public",
+    "category": "Consécration",
+    "refrain": "Oh! Agneau de Dieu,\nJe viens, je viens!",
+    "verses": [
+      "Tel que je suis, sans rien à moi,\nSinon ton sang versé pour moi,\nEt ta voix qui m'appelle à toi,\nAgneau de Dieu, je viens, je viens!",
+      "Tel que je suis, bien vacillant,\nEn proie au doute à chaque instant,\nLutte au dehors, crainte au dedans,\nAgneau de Dieu, je viens, je viens!",
+      "Tel que je suis, ton cœur est prêt\nÀ prendre le mien tel qu'il est,\nPour tout changer, Sauveur parfait!\nAgneau de Dieu, je viens, je viens!"
+    ]
+  },
+  {
+    "id": "h5",
+    "number": 5,
+    "title": "Mon Dieu, plus près de Toi",
+    "author": "Sarah F. Adams — Domaine public",
+    "category": "Adoration",
+    "refrain": "",
+    "verses": [
+      "Mon Dieu, plus près de Toi,\nPlus près de Toi!\nC'est le mot de ma foi:\nPlus près de Toi!\nDans le jour où l'épreuve\nDéborde comme un fleuve,\nGarde-moi près de Toi,\nPlus près de Toi!",
+      "Plus près de Toi, Seigneur,\nPlus près de Toi!\nTiens-moi dans ma douleur\nTout près de Toi!\nAlors que la souffrance\nFait son œuvre en silence,\nToujours plus près de Toi,\nSeigneur, tiens-moi!",
+      "Plus près de Toi, toujours\nPlus près de Toi!\nDonne-moi ton secours,\nSoutiens ma foi!\nQue Satan se déchaîne,\nTon amour me ramène\nToujours plus près de Toi,\nPlus près de Toi!"
+    ]
+  },
+  {
+    "id": "h6",
+    "number": 6,
+    "title": "Rocher d'âge en âge",
+    "author": "Augustus M. Toplady — Domaine public",
+    "category": "Prière & Confiance",
+    "refrain": "",
+    "verses": [
+      "Rocher d'âge en âge, fendu pour moi,\nLaisse-moi me cacher en Toi!\nQue l'eau et le sang de Ton flanc percé\nSoient pour moi le double remède:\nMe lave de la souillure,\nEt me garde de son pouvoir.",
+      "Rien dans mes mains je n'apporte,\nSimplement à Ta croix je m'accroche.\nNu, je viens à Toi pour être vêtu;\nFaible, vers Toi je cherche la grâce.\nSouillé, à la fontaine je cours:\nLave-moi, Sauveur, ou je meurs."
+    ]
+  }
+]

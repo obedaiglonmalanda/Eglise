@@ -1,0 +1,104 @@
+[
+  {
+    "id": "s1",
+    "title": "La Révélation des Sept Sceaux (Introduction)",
+    "speaker": "William Marrion Branham",
+    "date": "Mars 1963",
+    "location": "Jeffersonville, Indiana",
+    "category": "Prophétie",
+    "duration": "1h 45min",
+    "hasAudio": false,
+    "summary": "Série fondatrice portant sur l'ouverture des Sept Sceaux du livre d'Apocalypse et la révélation de la Parole cachée au temps de la fin.",
+    "transcriptNote": "Fiche de démonstration. Ajoutez ici le lien audio MP3 ou la transcription officielle vérifiée avant diffusion.",
+    "scriptureRefs": ["Apocalypse 5:1-9", "Apocalypse 10:7", "Malachie 4:5-6"],
+    "content": [
+      "Cette entrée prépare l'intégration de la prédication officielle dans votre bibliothèque hors-ligne.",
+      "Thèmes principaux à étudier :",
+      "1. Le plan de rédemption scellé et la personne du Rédempteur digne d'ouvrir le livre.",
+      "2. L'importance du message du septième ange selon Apocalypse 10:7.",
+      "3. L'appel à une consécration profonde et à une foi fondée uniquement sur les Écritures.",
+      "Remplacez ce texte dans assets/data/sermons.json (ou depuis votre futur backend) par la transcription complète autorisée."
+    ]
+  },
+  {
+    "id": "s2",
+    "title": "Les Sept Âges de l'Église (Présentation)",
+    "speaker": "William Marrion Branham",
+    "date": "Décembre 1960",
+    "location": "Jeffersonville, Indiana",
+    "category": "Doctrine",
+    "duration": "1h 30min",
+    "hasAudio": false,
+    "summary": "Étude biblique des sept églises d'Apocalypse 2 et 3, présentant l'histoire spirituelle de l'Église chrétienne jusqu'au temps du soir.",
+    "transcriptNote": "Fiche de démonstration. Ajoutez ici le lien audio MP3 ou la transcription officielle vérifiée avant diffusion.",
+    "scriptureRefs": ["Apocalypse 1:12-20", "Apocalypse 2:1-7", "Apocalypse 3:14-22"],
+    "content": [
+      "Cette fiche regroupe les repères d'étude pour la série des Sept Âges de l'Église.",
+      "Points de méditation :",
+      "• Chaque âge possède son messager, sa lumière et son avertissement adressé par Christ Lui-même.",
+      "• L'importance de conserver le premier amour et de résister à la tiédeur spirituelle.",
+      "• La promesse accordée au vainqueur à la fin de chaque âge.",
+      "Insérez ici le texte officiel complet lorsque vos fichiers seront prêts."
+    ]
+  },
+  {
+    "id": "s3",
+    "title": "La Parole Parlée est la Semence Originelle",
+    "speaker": "William Marrion Branham",
+    "date": "Mars 1962",
+    "location": "Jeffersonville, Indiana",
+    "category": "Foi & Parole",
+    "duration": "2h 00min",
+    "hasAudio": false,
+    "summary": "Enseignement sur la puissance créatrice de la Parole de Dieu et le retour à la semence originelle de l'Évangile.",
+    "transcriptNote": "Fiche de démonstration. Ajoutez ici le lien audio MP3 ou la transcription officielle vérifiée avant diffusion.",
+    "scriptureRefs": ["Genèse 1:11", "Luc 8:11", "Jean 1:1-14"],
+    "content": [
+      "Fiche de préparation pour la prédication « La Parole Parlée est la Semence Originelle ».",
+      "Axe d'étude :",
+      "• Toute semence se reproduit selon son espèce ; ainsi la Parole pure produit la vraie Vie de Christ.",
+      "• La foi vient de ce qu'on entend, et ce qu'on entend vient de la Parole de Christ.",
+      "• L'Épouse doit marcher en accord parfait avec la Parole confirmée.",
+      "Ajoutez votre source audio ou texte officiel dans assets/data/sermons.json."
+    ]
+  },
+  {
+    "id": "s4",
+    "title": "Le Signe (The Token)",
+    "speaker": "William Marrion Branham",
+    "date": "Septembre 1963",
+    "location": "Jeffersonville, Indiana",
+    "category": "Vie chrétienne",
+    "duration": "1h 55min",
+    "hasAudio": false,
+    "summary": "Parallèle entre le sang de l'agneau pascal en Exode 12 et le Saint-Esprit, Signe de la rédemption pour l'Église aujourd'hui.",
+    "transcriptNote": "Fiche de démonstration. Ajoutez ici le lien audio MP3 ou la transcription officielle vérifiée avant diffusion.",
+    "scriptureRefs": ["Exode 12:13", "Actes 2:38", "Éphésiens 4:30"],
+    "content": [
+      "Ce résumé sert de modèle pour classer vos prédications par thème et faciliter la révision.",
+      "Réflexions clés :",
+      "• En Égypte, le sang devait être appliqué sur les linteaux pour que l'ange destructeur passe par-dessus.",
+      "• Aujourd'hui, le Saint-Esprit en nous est la preuve visible de notre alliance avec Dieu.",
+      "• Chaque foyer chrétien est appelé à vivre sous le Signe par la prière, la repentance et l'amour.",
+      "Vous pourrez bientôt associer directement le fichier audio local ou le streaming."
+    ]
+  },
+  {
+    "id": "s5",
+    "title": "L'amour divin qui surpasse toute connaissance",
+    "speaker": "Pasteur — Amour Divin Tabernacle",
+    "date": "Culte dominical (exemple)",
+    "location": "Amour Divin Tabernacle",
+    "category": "Culte local",
+    "duration": "0h 55min",
+    "hasAudio": false,
+    "summary": "Exemple de fiche pour les prédications enregistrées localement lors des cultes d'Amour Divin Tabernacle.",
+    "transcriptNote": "Exemple de culte local. Remplacez par les prédications réelles du pasteur de l'église.",
+    "scriptureRefs": ["1 Corinthiens 13:1-13", "Jean 13:34-35", "Romains 8:28"],
+    "content": [
+      "Cette catégorie permet aux membres d'Amour Divin Tabernacle de retrouver facilement les prédications des cultes locaux.",
+      "Vous pouvez renseigner pour chaque culte : la date exacte, le nom de l'orateur, les versets lus, le résumé et le lien vers l'audio enregistré.",
+      "Même sans connexion Internet, les fidèles pourront relire les notes et retrouver les références bibliques partagées à l'assemblée."
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "churchName": "Amour Divin Tabernacle",
+  "subtitle": "Église du Message du Temps de la Fin",
+  "mission": "Annoncer l'Évangile de Jésus-Christ et persévérer dans la foi apostolique restaurée en ce temps du soir, dans l'amour fraternel et la simplicité.",
+  "addressLabel": "Amour Divin Tabernacle (Nsanda)",
+  "mapsUrl": "https://maps.app.goo.gl/Z54Y3HEJmbz966cHA?g_st=ac",
+  "pastorName": "Berger Moise Kaka",
+  "phoneDisplay": "0844 281 642",
+  "phoneDial": "+243844281642",
+  "email": "contact.adt-nsanda@gmail.com",
+  "schedule": [
+    {
+      "id": "sch1",
+      "day": "Dimanche",
+      "title": "Culte dominical",
+      "time": "8h30’ à 11h45’",
+      "description": "Culte d'adoration, louange et prédication de la Parole.",
+      "type": "Culte"
+    },
+    {
+      "id": "sch2",
+      "day": "Lundi",
+      "title": "Réunion matinale",
+      "time": "6h30’ à 8h00’",
+      "description": "Moment de prière et d'exhortation pour bien commencer la semaine.",
+      "type": "Prière"
+    },
+    {
+      "id": "sch3",
+      "day": "Mercredi",
+      "title": "Réunion de la semaine",
+      "time": "16h30’ à 18h00’",
+      "description": "Étude biblique et communion fraternelle autour du Message.",
+      "type": "Étude"
+    },
+    {
+      "id": "sch4",
+      "day": "Vendredi",
+      "title": "Réunion du soir",
+      "time": "16h30’ à 18h00’",
+      "description": "Prière, intercession et exhortation spirituelle.",
+      "type": "Prière"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Bienvenue sur l'application Amour Divin Tabernacle",
+      "date": "Annonce officielle",
+      "category": "Information",
+      "body": "Retrouvez ici la Bible complète Louis Segond 1910 avec lecture audio (TTS), le programme des cultes, les cantiques, vos notes de méditation et vos sujets de prière — même sans connexion Internet."
+    },
+    {
+      "id": "a2",
+      "title": "Programme hebdomadaire confirmé",
+      "date": "Dim • Lun • Mer • Ven",
+      "category": "Programme",
+      "body": "Dimanche : 8h30’ à 11h45’ | Lundi : 6h30’ à 8h00’ | Mercredi : 16h30’ à 18h00’ | Vendredi : 16h30’ à 18h00’. Soyez les bienvenus !"
+    },
+    {
+      "id": "a3",
+      "title": "Contact du berger Moise Kaka",
+      "date": "Secrétariat & Pastorale",
+      "category": "Contact",
+      "body": "Pour tout besoin spirituel, renseignement ou accompagnement, contactez le berger Moise Kaka au 0844 281 642 ou écrivez à contact.adt-nsanda@gmail.com."
+    }
+  ],
+  "givingMethods": [
+    {
+      "id": "g1",
+      "provider": "Paiement mobile officiel",
+      "accountName": "Berger Moise Kaka — Amour Divin Tabernacle",
+      "number": "0844 281 642",
+      "note": "Numéro officiel communiqué par l'église pour les dîmes, offrandes et soutiens (format international : +243 844 281 642).",
+      "isPlaceholder": false
+    },
+    {
+      "id": "g2",
+      "provider": "Caisse de l'église (en présentiel)",
+      "accountName": "Panier des offrandes et dîmes",
+      "number": "Disponible lors des cultes",
+      "note": "Dîmes et offrandes volontaires déposées dans l'ordre et la discrétion pendant les réunions à l'église.",
+      "isPlaceholder": false
+    }
+  ]
+}
